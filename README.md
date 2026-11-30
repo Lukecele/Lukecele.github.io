@@ -27,7 +27,7 @@ This portfolio is purposefully separated from institutional analysis pipelines a
 
 - **01 / Computational Lab & 3D Twin** — Interactive 3D Tumor Sanctuary (Hugging Face WebGL Space), Spatial Oncology 60 FPS Simulator, and the 5-part 4K Biophysical Simulation Series.
 - **02 / Current Research** — *Inflammatory Onco-Physics* (*N* = 3,443, 10 cohorts, Preprint v2 `10.21203/rs.3.rs-11695210/v2`, Zenodo `10.5281/zenodo.24393472`), *The Spatial-Genomic Oncology Continuum* (Preprint v2 `10.21203/rs.3.rs-11530312/v2`, Zenodo `10.5281/zenodo.24393478`), *Conditional Sub-Threshold Compartments & Translational Extensions* (Preprint v2 `10.21203/rs.3.rs-11633521/v2`, Zenodo `10.5281/zenodo.24393479`), and *Neuro-Glymphatic Tau Dynamics (NGTD)* (*N* = 2,758, `10.5281/zenodo.24393484`).
-- **03 / Research Systems & Software** — Suite of open-source packages and platforms: *Inflammatory Onco-Physics*, *Spatial Continuum Oncology*, *Neuro-Glymphatic Continuum*, *Spatial Continuum Translational*, *InSituGame*, *Spatial Architecture (EGFR)*, *HTBI Bedside Calculator* (Streamlit Cloud), *InSituVision-AI*, *MedTerminal* (3D WebGL), and *CiteGuard MCP* (`citeguard-mcp`, PyPI, Official MCP Registry, ELIXIR `bio.tools` & Zenodo `10.5281/zenodo.24553130`).
+- **03 / Research Systems & Software** — Suite of open-source packages and platforms: *Inflammatory Onco-Physics*, *Spatial Continuum Oncology*, *Neuro-Glymphatic Continuum*, *Spatial Continuum Translational*, *InSituGame*, *Spatial Architecture (EGFR)*, *HTBI Bedside Calculator* (Streamlit Cloud), *InSituVision-AI*, *MedTerminal* (3D WebGL), **[CiteGuard Web](https://lucacelebrano.me/citeguard/)** (`.pdf`, `.docx`, `.tex`, Overleaf `.zip` citation auditor with Clean `.bib` and vector PDF Integrity Certificates), and **[CiteGuard MCP](https://github.com/Lukecele/citeguard-mcp)** (`citeguard-mcp v0.1.5`, PyPI, Official MCP Registry, ELIXIR `bio.tools` & Zenodo `10.5281/zenodo.24553130`).
 - **04 / Luca's Cave** — Research manifesto, Systems Roots (*Arbitrage Inception*), interactive reproducible research Side Quests, and the 3×3 Quotes & Cinema gallery.
 - **05 / Contact & Network** — Direct academic email, GitHub (`@Lukecele`), verified ORCID (`0009-0007-0931-3555`), Hugging Face Lab (`spatial-continuum-lab`), Curriculum Vitae (`cv.pdf`), and open-source portfolio repository.
 
@@ -46,7 +46,7 @@ Built as a high-performance static Progressive Web App (PWA) with a minimal buil
 - High-resolution SVG/PNG app and touch icons;
 - Serverless and zero-database architecture.
 
-The interface is engineered for keyboard accessibility, reduced motion preferences (`prefers-reduced-motion`), mobile devices, and high-density desktop displays. Audio is strictly opt-in and never autoplays.
+The interface is designed for keyboard accessibility, reduced motion preferences (`prefers-reduced-motion`), mobile devices, and high-density desktop displays. Audio is strictly opt-in and never autoplays.
 
 ## Local Development
 
