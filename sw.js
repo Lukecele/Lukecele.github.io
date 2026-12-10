@@ -1,4 +1,4 @@
-const CACHE = "lukecele-research-v58";
+const CACHE = "lukecele-research-v59";
 const CORE = [
   "/",
   "/index.html",
