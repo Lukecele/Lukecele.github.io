@@ -246,6 +246,42 @@ h3 { margin-bottom: 12px; font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1
 .card-links a { color: var(--accent); font-size: .8rem; font-weight: 800; text-decoration: none; }
 .card-links a:hover { text-decoration: underline; }
 
+/* Featured Game */
+.game-showcase {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(230px, .75fr);
+  gap: 38px;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 48px);
+  border: 1px solid rgba(96, 217, 197, .38);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 84% 18%, rgba(34, 211, 238, .2), transparent 31%),
+    linear-gradient(135deg, rgba(11, 34, 53, .97), rgba(16, 32, 57, .95) 52%, rgba(34, 28, 67, .92));
+  box-shadow: var(--shadow-glow);
+}
+.game-showcase::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(105deg, transparent 0 58%, rgba(119, 169, 255, .06) 58% 72%, transparent 72%);
+  content: "";
+  pointer-events: none;
+}
+.game-showcase-copy { position: relative; z-index: 1; min-width: 0; }
+.game-showcase h3 { margin-bottom: 14px; font-size: clamp(1.7rem, 4vw, 2.65rem); letter-spacing: -.045em; }
+.game-showcase-copy > p { max-width: 760px; color: #c7d2e2; font-size: .98rem; line-height: 1.7; }
+.game-feature-list { display: grid; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .86rem; }
+.game-feature-list li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.55; }
+.game-feature-list li span { color: var(--accent); flex: 0 0 auto; }
+.game-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.game-stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.game-stat { min-height: 132px; display: flex; flex-direction: column; justify-content: center; padding: 20px; border: 1px solid rgba(119, 169, 255, .3); border-radius: 16px; background: rgba(7, 17, 31, .62); text-align: center; box-shadow: 0 14px 34px rgba(0, 0, 0, .22); }
+.game-stat strong { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1; }
+.game-stat span { margin-top: 10px; color: #c2ccda; font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+
 /* Terminal Install Box */
 .terminal-install-box {
   display: flex;
@@ -392,6 +428,7 @@ h3 { margin-bottom: 12px; font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1
   .quest-motto { grid-column: auto; }
   .system-grid { grid-template-columns: repeat(2, 1fr); }
   .compact-section { grid-template-columns: 1fr; gap: 25px; }
+  .game-showcase { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 620px) {
@@ -410,6 +447,10 @@ h3 { margin-bottom: 12px; font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1
   .quote-grid { grid-template-columns: 1fr; }
   .quest-grid { grid-template-columns: 1fr; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
+  .game-actions { flex-direction: column; }
+  .game-actions .button { width: 100%; justify-content: center; }
+  .game-stats { gap: 8px; }
+  .game-stat { min-height: 112px; padding: 16px 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_Official_Site-lucacelebrano.me-60d9c5?style=for-the-badge)](https://lucacelebrano.me/)
 [![PWA](https://img.shields.io/badge/PWA-Installable-blue?style=for-the-badge)](https://lucacelebrano.me/)
+[![Play Apex](https://img.shields.io/badge/PLAY-Apex_Mech_Survivor_3D-22d3ee?style=for-the-badge&labelColor=0b1220)](https://playgama.ai/play/h56tssx6cwboj5)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Lukecele/lukecele-research)
 [![GitHub stars](https://img.shields.io/github/stars/Lukecele/lukecele-research?style=for-the-badge&logo=github&color=gold)](https://github.com/Lukecele/lukecele-research)
 
@@ -23,13 +24,21 @@ It showcases current scientific monographs and preprints, open-source computatio
 
 This portfolio is purposefully separated from institutional analysis pipelines and thesis codebases. It serves as a personal index of research and software, not a clinical decision support system.
 
+## Featured Live Game
+
+**[Apex Mech Survivor 3D](https://playgama.ai/play/h56tssx6cwboj5)** is live on Playgama. It is a mobile-ready Three.js horde-survivor with eight Mechs, an infinite campaign, Endless mode, run-specific build choices, permanent Hangar progression, daily challenges, a global leaderboard, adaptive graphics, and nine languages.
+
 ## Sections
 
-- **01 / Computational Lab & 3D Twin** — Interactive 3D Tumor Sanctuary (Hugging Face WebGL Space), Spatial Oncology 60 FPS Simulator, and the 5-part 4K Biophysical Simulation Series.
-- **02 / Current Research** — *Inflammatory Onco-Physics* (*N* = 3,443, 10 cohorts, Preprint v3 `10.21203/rs.3.rs-11695210/v3`, Zenodo `10.5281/zenodo.24393472`), *The Spatial-Genomic Oncology Continuum* (Preprint v2 `10.21203/rs.3.rs-11530312/v2`, Zenodo `10.5281/zenodo.24393478`), *Conditional Sub-Threshold Compartments & Translational Extensions* (Preprint v2 `10.21203/rs.3.rs-11633521/v2`, Zenodo `10.5281/zenodo.24393479`), and *Neuro-Glymphatic Tau Dynamics (NGTD)* (*N* = 2,758, `10.5281/zenodo.24393484`).
-- **03 / Research Systems & Software** — Suite of open-source packages and platforms: *Inflammatory Onco-Physics*, *Spatial Continuum Oncology*, *Neuro-Glymphatic Continuum*, *Spatial Continuum Translational*, *InSituGame*, *Spatial Architecture (EGFR)*, *HTBI Bedside Calculator* (Streamlit Cloud), *InSituVision-AI*, *MedTerminal* (3D WebGL), **[CiteGuard Web `v1.1.1`](https://lucacelebrano.me/citeguard/)** ([Releases](https://github.com/Lukecele/citeguard-web/releases) — two-column `.pdf`, slides, `.docx`, `.tex`, Overleaf `.zip`, `.ris`, `.nbib`, `.enw` citation auditor with Clean `.bib`/`.ris` & vector PDF Integrity Certificates), and **[CiteGuard MCP `v0.2.1`](https://github.com/Lukecele/citeguard-mcp)** (PyPI, Official MCP Registry, ELIXIR `bio.tools` & Zenodo `10.5281/zenodo.24553129`).
-- **04 / Luca's Cave** — Research manifesto, Systems Roots (*Arbitrage Inception*), interactive reproducible research Side Quests, and the 3×3 Quotes & Cinema gallery.
-- **05 / Contact & Network** — Direct academic email, GitHub (`@Lukecele`), verified ORCID (`0009-0007-0931-3555`), Hugging Face Lab (`spatial-continuum-lab`), Curriculum Vitae (`cv.pdf`), and open-source portfolio repository.
+- **01 / My Story** — Naples roots across research, open source, Web3, product building, and independent creative work.
+- **02 / Scientific Research & Preprints** — *Inflammatory Onco-Physics*, *The Spatial-Genomic Oncology Continuum*, *Conditional Sub-Threshold Compartments & Translational Extensions*, and *Neuro-Glymphatic Tau Dynamics (NGTD)*.
+- **03 / Computational Lab & 3D Twin** — Interactive 3D Tumor Sanctuary, Spatial Oncology 60 FPS simulation, and the 5-part biophysical video series.
+- **04 / Software, Products & Open Source** — Bioconda and nf-core packages, PyPI/MCP software, CiteGuard Web, mobile apps, and upstream contributions.
+- **05 / Featured Game** — Direct Playgama launch, gameplay features, progression, localization, and adaptive graphics for *Apex Mech Survivor 3D*.
+- **06 / Web3 & DeFi** — Arbitrage Inception DEX, yield, RWA, scanner, and on-chain intelligence projects.
+- **07 / Music & Discography** — Audiomack releases, albums, singles, and the personal music PWA.
+- **08 / Creative Apps, Media & The Cave** — Historical video, interactive PWAs, side quests, quotes, and cinema.
+- **09 / Contact & Network** — Direct email, GitHub, LinkedIn, ORCID, Scholar, Hugging Face, CV, and site source repository.
 
 ## Technical Architecture
 
