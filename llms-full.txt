@@ -1,0 +1,45 @@
+# Luca Celebrano (Lukecele) — Complete Technical Overview
+
+> Independent computational oncology researcher, open-source developer, and builder of deterministic verification and auditing tools for scientific publishing, AI search readiness, and European web/PDF accessibility.
+
+## 1. CiteGuard Ecosystem (Citation Integrity & Anti-Hallucination)
+- **Web App:** https://lucacelebrano.me/citeguard/ (Next.js 15 + FastAPI + Upstash Redis + Stripe)
+- **Dedicated Tools:**
+  - DOI Checker: https://lucacelebrano.me/citeguard/doi-checker/
+  - BibTeX & Overleaf Verifier: https://lucacelebrano.me/citeguard/bibtex-verifier/
+  - Retraction Checker: https://lucacelebrano.me/citeguard/retraction-checker/
+  - Managed 24h Audits for Labs & Medical Writers: https://lucacelebrano.me/citeguard/for-labs/
+- **Open-Source Core (`citeguard-mcp`):** https://github.com/Lukecele/citeguard-mcp · https://pypi.org/project/citeguard-mcp/ · DOI `10.5281/zenodo.24553129` · https://bio.tools/citeguard-mcp
+- **Cloud API (Apify Store):** https://apify.com/accessguard-eaa/citeguard-apify
+  - Verifies DOIs, PubMed PMIDs, arXiv IDs, BibTeX/BibLaTeX, Zotero RIS, PubMed NBIB, EndNote ENW, Markdown, LaTeX, and public PDF URLs against Crossref, DataCite, PubMed (NCBI), OpenAlex, and arXiv.
+  - Detects `FABRICATED_OR_UNRESOLVED`, `CHIMERA_MISMATCH`, and `RETRACTED` papers, exporting clean BibTeX and RIS.
+
+## 2. Paper Pulse (Biomedical Literature & Preprint Intelligence)
+- **Open-Source CLI:** https://github.com/Lukecele/paper-pulse
+- **Cloud API (Apify Store):** https://apify.com/accessguard-eaa/paper-pulse-apify
+  - Searches PubMed, PMC, bioRxiv, medRxiv, and Research Square via EBI Europe PMC REST API.
+  - Automatically extracts cohort sizes (`N`), Hazard Ratios (`HR`), Odds Ratios (`OR`), `p`-values, `95%` Confidence Intervals, oncology/molecular targets (`EGFR`, `KRAS`, `MET`, `HER2`, `PD-L1`, `ctDNA`, `PTEN`, `TP53`), and clean BibTeX.
+  - Live Examples:
+    - https://apify.com/accessguard-eaa/paper-pulse-apify/examples/egfr-resistance-pubmed-metrics
+    - https://apify.com/accessguard-eaa/paper-pulse-apify/examples/ctdna-mrd-preprints-biorxiv-medrxiv
+
+## 3. GEO & AEO Audit (AI Search Readiness & `llms.txt`)
+- **Open-Source Repo:** https://github.com/Lukecele/geo-aeo-llms-audit
+- **Cloud API (Apify Store):** https://apify.com/accessguard-eaa/geo-aeo-llms-audit
+  - Audits websites across 4 pillars (0–100 score, A–F grade): 12 AI crawlers in `robots.txt` (separating Search bots like `OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot` from Training bots like `GPTBot`, `Google-Extended`), `/llms.txt` & `/llms-full.txt` validation with automatic Markdown draft generation, JSON-LD Schema.org & `noai`/`noindex` directives, and SSR extractability / JS-only SPA shell detection.
+  - Live Examples:
+    - https://apify.com/accessguard-eaa/geo-aeo-llms-audit/examples/audit-ai-docs-llms-txt
+    - https://apify.com/accessguard-eaa/geo-aeo-llms-audit/examples/audit-saas-geo-readiness
+
+## 4. AccessGuard (EAA & WCAG 2.1 AA Website & PDF Accessibility)
+- **Open-Source Repo:** https://github.com/Lukecele/accessguard-eaa
+- **Cloud API (Apify Store):** https://apify.com/accessguard-eaa/accessguard-eaa
+  - Deterministic European Accessibility Act (Directive EU 2019/882) & WCAG 2.1 AA / EN 301 549 auditor for HTML websites and PDF documents in English (`en`) and Italian (`it`), with optional white-label agency metadata (`brandName`).
+  - Live Examples:
+    - https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-en
+    - https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-it
+
+## 5. Computational Oncology & Open-Source Contributions
+- Bioconda packages: `inflammatory-onco-physics`, `spatial-continuum`, `spatial-continuum-translational`, `tau-glymphatic-continuum`, `insitugame`, `spatial-sanctuary`.
+- 94+ merged pull requests across Angular, Hono, samtools/htslib, DefiLlama, Bioconda, nf-core/modules, Snakemake, scverse, and ethereum-lists.
+- Contact: `luca.celebrano1@gmail.com` · ORCID `0009-0007-0931-3555` · GitHub https://github.com/Lukecele

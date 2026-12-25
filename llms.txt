@@ -1,0 +1,29 @@
+# Luca Celebrano (Lukecele)
+
+> Independent computational oncology researcher, open-source developer, and creator of CiteGuard, Paper Pulse, AccessGuard (EAA/WCAG), and GEO & AEO AI Search Readiness tools — based in Naples, Italy.
+
+## Flagship Web Apps & Citation Integrity
+- [CiteGuard Web — Forensic Scientific Citation Auditor](https://lucacelebrano.me/citeguard/): Audit PDF, DOCX, LaTeX, Overleaf .zip, BibTeX, RIS, and PubMed NBIB files for hallucinated DOIs, Chimera metadata mismatches, and retracted papers across Crossref, DataCite, PubMed, OpenAlex & arXiv.
+- [Free Online DOI Checker](https://lucacelebrano.me/citeguard/doi-checker/): Bulk DOI verification and fake DOI detection across 5 scholarly registries.
+- [BibTeX & Overleaf Citation Verifier](https://lucacelebrano.me/citeguard/bibtex-verifier/): Audit `.bib`, `.tex + .bib`, and Overleaf `.zip` projects and export clean bibliographies.
+- [Retraction Checker](https://lucacelebrano.me/citeguard/retraction-checker/): Screen manuscripts and bibliographies for retracted publications before peer review.
+- [CiteGuard for Labs & Medical Writers](https://lucacelebrano.me/citeguard/for-labs/): 24-hour human-reviewed citation & retraction audit service for labs, medical writing agencies, and editorial teams.
+
+## Cloud APIs on Apify Store (Pay-per-Event, MCP & n8n Ready)
+- [GEO & AEO Audit — AI Search Readiness & llms.txt Checker](https://apify.com/accessguard-eaa/geo-aeo-llms-audit): Checks 12 AI crawlers in robots.txt, validates `/llms.txt` & `/llms-full.txt` (auto-generates drafts), JSON-LD Schema.org, and SSR extractability.
+- [AccessGuard — EAA & WCAG 2.1 Website & PDF Accessibility](https://apify.com/accessguard-eaa/accessguard-eaa): Deterministic European Accessibility Act (EAA) & WCAG 2.1 AA auditor for websites and PDFs in English and Italian.
+- [CiteGuard — Scientific Citation, DOI & Retraction Verifier](https://apify.com/accessguard-eaa/citeguard-apify): Bulk verification API for DOIs, PMIDs, arXiv IDs, BibTeX, and public PDF/document URLs with BibTeX & RIS export.
+- [Paper Pulse — PubMed, bioRxiv & medRxiv Literature Scraper](https://apify.com/accessguard-eaa/paper-pulse-apify): Searches Europe PMC and automatically extracts sample sizes (N), Hazard/Odds Ratios, p-values, 95% CIs, biomarkers, and BibTeX.
+- [All Apify Actors by Luca Celebrano](https://apify.com/accessguard-eaa): Full Apify Store developer profile and public showcase tasks.
+
+## Open-Source Packages & Repositories
+- [citeguard-mcp (GitHub)](https://github.com/Lukecele/citeguard-mcp): Zero-dependency Python MCP server and CLI for anti-hallucination citation verification (PyPI: `citeguard-mcp`, Zenodo DOI `10.5281/zenodo.24553129`, ELIXIR `bio.tools`).
+- [paper-pulse (GitHub)](https://github.com/Lukecele/paper-pulse): Zero-dependency biomedical literature & preprint intelligence CLI.
+- [accessguard-eaa (GitHub)](https://github.com/Lukecele/accessguard-eaa): Open-source EAA & WCAG 2.1 AA website and PDF accessibility auditor.
+- [geo-aeo-llms-audit (GitHub)](https://github.com/Lukecele/geo-aeo-llms-audit): Open-source GEO/AEO AI Search Readiness and `llms.txt` auditor.
+- [Homepage & Research Portfolio](https://lucacelebrano.me/): Computational oncology models, Bioconda packages, 94+ merged open-source PRs, and interactive software.
+
+## Optional
+- [Full Documentation Summary (llms-full.txt)](https://lucacelebrano.me/llms-full.txt)
+- [ORCID Profile](https://orcid.org/0009-0007-0931-3555)
+- [GitHub Profile](https://github.com/Lukecele)
