@@ -21,7 +21,7 @@
 - [paper-pulse (GitHub)](https://github.com/Lukecele/paper-pulse): Zero-dependency biomedical literature & preprint intelligence CLI.
 - [accessguard-eaa (GitHub)](https://github.com/Lukecele/accessguard-eaa): Open-source EAA & WCAG 2.1 AA website and PDF accessibility auditor.
 - [geo-aeo-llms-audit (GitHub)](https://github.com/Lukecele/geo-aeo-llms-audit): Open-source GEO/AEO AI Search Readiness and `llms.txt` auditor.
-- [Homepage & Research Portfolio](https://lucacelebrano.me/): Computational oncology models, Bioconda packages, 94+ merged open-source PRs, and interactive software.
+- [Homepage & Research Portfolio](https://lucacelebrano.me/): Computational oncology models, Bioconda packages, 96+ merged open-source PRs, and interactive software.
 
 ## Optional
 - [Full Documentation Summary (llms-full.txt)](https://lucacelebrano.me/llms-full.txt)

@@ -41,5 +41,5 @@
 
 ## 5. Computational Oncology & Open-Source Contributions
 - Bioconda packages: `inflammatory-onco-physics`, `spatial-continuum`, `spatial-continuum-translational`, `tau-glymphatic-continuum`, `insitugame`, `spatial-sanctuary`.
-- 94+ merged pull requests across Angular, Hono, samtools/htslib, DefiLlama, Bioconda, nf-core/modules, Snakemake, scverse, and ethereum-lists.
+- 96+ merged pull requests (69 upstream across 27 external repos) including Bioconda (16 PRs), DefiLlama (14 PRs), nf-core (10 PRs), Angular, Hono, samtools/htslib, Snakemake, scverse, viem, and ethereum-lists.
 - Contact: `luca.celebrano1@gmail.com` · ORCID `0009-0007-0931-3555` · GitHub https://github.com/Lukecele
