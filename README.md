@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_Official_Site-lucacelebrano.me-60d9c5?style=for-the-badge)](https://lucacelebrano.me/)
 [![PWA](https://img.shields.io/badge/PWA-Installable-blue?style=for-the-badge)](https://lucacelebrano.me/)
-[![Play Apex](https://img.shields.io/badge/PLAY-Apex_Mech_Survivor_3D-22d3ee?style=for-the-badge&labelColor=0b1220)](https://playgama.ai/play/h56tssx6cwboj5)
+[![Play Apex on GamePix](https://img.shields.io/badge/PLAY_ON_GAMEPIX-Apex_Mech_Survivor_3D-22d3ee?style=for-the-badge&labelColor=0b1220)](https://www.gamepix.com/play/apex-mech-survivor-3d)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Lukecele/lukecele-research)
 [![GitHub stars](https://img.shields.io/github/stars/Lukecele/lukecele-research?style=for-the-badge&logo=github&color=gold)](https://github.com/Lukecele/lukecele-research)
 
@@ -26,7 +26,7 @@ This portfolio is purposefully separated from institutional analysis pipelines a
 
 ## Featured Live Game
 
-**[Apex Mech Survivor 3D](https://playgama.ai/play/h56tssx6cwboj5)** is live on Playgama. It is a mobile-ready Three.js horde-survivor with eight Mechs, an infinite campaign, Endless mode, run-specific build choices, permanent Hangar progression, daily challenges, a global leaderboard, adaptive graphics, and nine languages.
+**[Apex Mech Survivor 3D](https://www.gamepix.com/play/apex-mech-survivor-3d)** is live on **GamePix** (and [Playgama](https://playgama.ai/play/h56tssx6cwboj5)). It is a 6.4 MB instant-play Three.js/WebGL 3D roguelite mech arena for desktop and mobile with Full Manual, Auto-Move + Manual Aim, and Smart Auto-Pilot AI modes, Mythic Weapon Fusions, Endless Inferno, Boss Rush, 3D Hangar upgrades, AFK Patrol rewards, adaptive graphics, and nine languages.
 
 ## Sections
 
@@ -34,7 +34,7 @@ This portfolio is purposefully separated from institutional analysis pipelines a
 - **02 / Scientific Research & Preprints** — *Inflammatory Onco-Physics*, *The Spatial-Genomic Oncology Continuum*, *Conditional Sub-Threshold Compartments & Translational Extensions*, and *Neuro-Glymphatic Tau Dynamics (NGTD)*.
 - **03 / Computational Lab & 3D Twin** — Interactive 3D Tumor Sanctuary, Spatial Oncology 60 FPS simulation, and the 5-part biophysical video series.
 - **04 / Software, Products & Open Source** — Bioconda and nf-core packages, PyPI/MCP software, CiteGuard Web, mobile apps, and upstream contributions.
-- **05 / Featured Game** — Direct Playgama launch, gameplay features, progression, localization, and adaptive graphics for *Apex Mech Survivor 3D*.
+- **05 / Featured Game** — Direct GamePix & Playgama launch, Smart Auto-Pilot AI & control modes, progression, localization, and adaptive graphics for *Apex Mech Survivor 3D*.
 - **06 / Web3 & DeFi** — Arbitrage Inception DEX, yield, RWA, scanner, and on-chain intelligence projects.
 - **07 / Music & Discography** — Audiomack releases, albums, singles, and the personal music PWA.
 - **08 / Creative Apps, Media & The Cave** — Historical video, interactive PWAs, side quests, quotes, and cinema.

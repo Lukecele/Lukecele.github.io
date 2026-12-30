@@ -23,6 +23,9 @@
 - [geo-aeo-llms-audit (GitHub)](https://github.com/Lukecele/geo-aeo-llms-audit): Open-source GEO/AEO AI Search Readiness and `llms.txt` auditor.
 - [Homepage & Research Portfolio](https://lucacelebrano.me/): Computational oncology models, Bioconda packages, 96+ merged open-source PRs, and interactive software.
 
+## Live HTML5 / WebGL Games
+- [Apex Mech Survivor 3D (GamePix)](https://www.gamepix.com/play/apex-mech-survivor-3d): Instant-play 3D roguelite mech arena built with Three.js/WebGL (6.4 MB, desktop & mobile portrait/landscape, Full Manual / Auto-Move + Manual Aim / Smart Auto-Pilot AI, Mythic Weapon Fusions, 3D Hangar & AFK Patrol, 9 languages). Also playable on [Playgama](https://playgama.ai/play/h56tssx6cwboj5).
+
 ## Optional
 - [Full Documentation Summary (llms-full.txt)](https://lucacelebrano.me/llms-full.txt)
 - [ORCID Profile](https://orcid.org/0009-0007-0931-3555)

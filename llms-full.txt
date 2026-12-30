@@ -39,7 +39,12 @@
     - https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-en
     - https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-it
 
-## 5. Computational Oncology & Open-Source Contributions
+## 5. Live HTML5 / WebGL Games
+- **Apex Mech Survivor 3D:** https://www.gamepix.com/play/apex-mech-survivor-3d (also on Playgama: https://playgama.ai/play/h56tssx6cwboj5)
+  - Instant-play 3D roguelite mech arena survivor built with Three.js, TypeScript, and Vite (`6.4 MB` total bundle, desktop and mobile portrait/landscape, 9 languages).
+  - Features Full Manual, Auto-Move + Manual Aim, and Smart Auto-Pilot AI control modes, Mythic Weapon Fusions, Mini-Bosses & Stage Bosses, Endless Inferno, Boss Rush, 3D Hangar upgrades, Supply Crates, and AFK Patrol / Playtime Milestones.
+
+## 6. Computational Oncology & Open-Source Contributions
 - Bioconda packages: `inflammatory-onco-physics`, `spatial-continuum`, `spatial-continuum-translational`, `tau-glymphatic-continuum`, `insitugame`, `spatial-sanctuary`.
 - 96+ merged pull requests (69 upstream across 27 external repos) including Bioconda (16 PRs), DefiLlama (14 PRs), nf-core (10 PRs), Angular, Hono, samtools/htslib, Snakemake, scverse, viem, and ethereum-lists.
 - Contact: `luca.celebrano1@gmail.com` · ORCID `0009-0007-0931-3555` · GitHub https://github.com/Lukecele
