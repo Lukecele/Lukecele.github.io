@@ -4,6 +4,7 @@
 
 ## Flagship Web Apps & Citation Integrity
 - [CiteGuard Web — Forensic Scientific Citation Auditor](https://lucacelebrano.me/citeguard/): Audit PDF, DOCX, LaTeX, Overleaf .zip, BibTeX, RIS, and PubMed NBIB files for hallucinated DOIs, Chimera metadata mismatches, and retracted papers across Crossref, DataCite, PubMed, OpenAlex & arXiv.
+- [MedTerminal SSM 2027 — Italian Medical Specialty Exam PWA](https://medterminal-ssm.vercel.app/): 19 complete medical manuals (169 chapters updated to 2025–2027 guidelines, 100% free), 1,134 FSRS-4.5 spaced-repetition cards, 1,134 clinical vignettes (+1/-0.25), Ripasso Fast Top 42, specialty/seat target calibration, 12 interactive ECGs, ABG interpreter, and Anki export.
 - [Free Online DOI Checker](https://lucacelebrano.me/citeguard/doi-checker/): Bulk DOI verification and fake DOI detection across 5 scholarly registries.
 - [BibTeX & Overleaf Citation Verifier](https://lucacelebrano.me/citeguard/bibtex-verifier/): Audit `.bib`, `.tex + .bib`, and Overleaf `.zip` projects and export clean bibliographies.
 - [Retraction Checker](https://lucacelebrano.me/citeguard/retraction-checker/): Screen manuscripts and bibliographies for retracted publications before peer review.

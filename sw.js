@@ -1,10 +1,10 @@
-const CACHE = "lukecele-research-v60";
+const CACHE = "lukecele-research-v61";
 const CORE = [
   "/",
   "/index.html",
   "/privacy.html",
   "/cookie-policy.html",
-  "/styles.css?v=23",
+  "/styles.css?v=24",
   "/app.bundle.js?v=7",
   "/manifest.webmanifest",
   "/icon-192.png",

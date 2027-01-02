@@ -14,6 +14,10 @@
   - Verifies DOIs, PubMed PMIDs, arXiv IDs, BibTeX/BibLaTeX, Zotero RIS, PubMed NBIB, EndNote ENW, Markdown, LaTeX, and public PDF URLs against Crossref, DataCite, PubMed (NCBI), OpenAlex, and arXiv.
   - Detects `FABRICATED_OR_UNRESOLVED`, `CHIMERA_MISMATCH`, and `RETRACTED` papers, exporting clean BibTeX and RIS.
 
+## 1b. MedTerminal SSM 2027 (Italian Medical Specialty Exam PWA)
+- **Web App:** https://medterminal-ssm.vercel.app/ (React + Vite + TypeScript + Upstash Redis + Stripe)
+- **Content:** 19 complete medical manuals (169 chapters updated to 2025–2027 clinical guidelines, 100% free), 1,134 FSRS-4.5 flashcards, 1,134 SSM clinical vignettes (+1/-0.25), Ripasso Fast Top 42 high-yield topics, specialty & university seat target calibration, 12 interactive ECGs, ABG interpreter, clinical calculators, Cloud Sync, and Anki `.tsv` export.
+
 ## 2. Paper Pulse (Biomedical Literature & Preprint Intelligence)
 - **Open-Source CLI:** https://github.com/Lukecele/paper-pulse
 - **Cloud API (Apify Store):** https://apify.com/accessguard-eaa/paper-pulse-apify
